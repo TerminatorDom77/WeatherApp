@@ -1,0 +1,9 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python.analysis.extraPaths": [
+    "C:/Spark/spark-4.2.0-bin-hadoop3/python"],
+    "terminal.integrated.env.windows": {
+        "SPARK_HOME": "C:\\Spark\\spark-4.2.0-bin-hadoop3",
+        "PYTHONPATH": "C:\\Spark\\spark-4.2.0-bin-hadoop3\\python;C:\\Spark\\spark-4.2.0-bin-hadoop3\\python\\lib\\py4j-0.10.9.9-src.zip;${env:PYTHONPATH}"
+    }
+}

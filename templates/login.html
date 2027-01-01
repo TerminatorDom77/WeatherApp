@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="static/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1 class="text-center">Login</h1>
+    </header>
+    <form class="d-flex flex-column ms-2 mt-2 align-items-start gap-2" onsubmit="login(event)">
+        <label for="username">Username: <input type="text" name="username" required></label>
+        <label for="password">Password: <input type="password" name="password" required></label>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+<script src="static/index.js"></script>
+</html>

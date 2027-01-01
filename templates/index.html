@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="static/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Weather App</h1>
+    </header>
+    <main class="ms-3">
+        <button class="btn btn-primary" id="logout-btn" onclick="logout()">Logout</button>
+        <h3>Choose a city</h3>
+        <select name="cities" id="cities"></select>
+        <div id="buttons">
+            <button type="button" class="btn btn-primary" onclick="displayData(event, 'MinTemp', 'MaxTemp')">Temperature Trends</button>
+            <button type="button" class="btn btn-primary" onclick="displayData(event, 'Rainfall')">Rainfall Patterns</button>
+        </div>
+        <h3>Extreme Weather</h3>
+        <div class="extreme-weather">
+            <form onsubmit="getExtremeWeather(event)">
+                <select id="filter-column" name="filter-column">
+                    <option value="MaxTemp">Max temperature</option>
+                    <option value="MinTemp">Min temperature</option>
+                    <option value="Rainfall">Rainfall</option>
+                    <option value="WindGustSpeed">Wind gust speed</option>
+                </select>
+                <label for="comparison-type">Comparison type (less than, greater than)</label>
+                <select name="comparison-type" id="comparison-type">
+                    <option value="&lt">Less than</option>
+                    <option value="&gt">Greater than</option>
+                </select>
+                <label for="filter-value">Value</label>
+                <input type="number" name="filter-value" id="filter-value">
+                <button class="btn btn-primary" type="submit">Submit</button>
+            </form>
+            <div>(Filtered results only have up to 10 values)</div>
+            <table class="table-bordered table-striped table-hover"; id="filtered-results"></table>
+        </div>
+        <div id="message"></div>
+        <div id="stats">{{stats_text}}</div>
+        <div id="results"></div>
+    </main>
+</body>
+<script src="static/index.js"></script>
+<script src="static/home.js"></script>
+</html>

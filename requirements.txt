@@ -1,0 +1,8 @@
+pandas
+matplotlib
+seaborn
+pyspark
+flask
+flask-sqlalchemy
+scikit-learn
+catboost
